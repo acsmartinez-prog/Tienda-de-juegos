@@ -1,0 +1,26 @@
+### Registro
+POST http://localhost:3000/auth/register
+Content-Type: application/json
+
+{
+  "nombre": "Alan",
+  "email": "alan@gmail.com",
+  "password": "123456"
+}
+
+###
+
+### Login
+POST http://localhost:3000/auth/login
+Content-Type: application/json
+
+{
+  "email": "alan@gmail.com",
+  "password": "123456"
+}
+
+###
+
+### Usuarios
+GET http://localhost:3000/users
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImFsYW5AZ21haWwuY29tIiwiaWQiOjEsImlhdCI6MTc4MzMxMTkyNCwiZXhwIjoxNzgzMzE1NTI0fQ.GpanIEkagR2j73PsGiFyFgrjMeAYUMTM1MTCx3dWrEs

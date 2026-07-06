@@ -1,0 +1,33 @@
+### Listar productos
+GET http://localhost:3000/producto
+
+### Guardar producto
+POST http://localhost:3000/producto
+Content-Type: application/json
+
+{
+    "nombre": "Grand Theft Auto V",
+    "precio": 29.99,
+    "cantidad": 15,
+    "imagen": "gta5.jpg",
+    "categoria": "Accion",
+    "plataforma": "PC",
+    "desarrollador": "Rockstar Games",
+    "fechaLanzamiento": "2013-09-17",
+    "descripcion": "Juego de mundo abierto"
+}
+
+### Mostrar producto
+GET http://localhost:3000/producto/1
+
+### Modificar producto
+PUT http://localhost:3000/producto/2
+Content-Type: application/json
+
+{
+  "nombre": "GTA V Premium",
+  "precio": 39.99
+}
+
+### Eliminar producto
+DELETE http://localhost:3000/producto/3
